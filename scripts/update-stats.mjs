@@ -20,9 +20,11 @@ for (let page = 1; ; page++) {
 }
 repositories = repositories.filter(repo => !repo.private && !repo.fork && !repo.archived);
 const languages = {};
+const repositoryData = [];
 // Sequential requests keep the job well below secondary API concurrency limits.
 for (const repo of repositories) {
   const data = await request(repo.languages_url);
+  repositoryData.push({name:repo.name,description:repo.description||'',stars:repo.stargazers_count,updatedAt:repo.pushed_at||repo.updated_at,languages:data});
   for (const [name, bytes] of Object.entries(data)) languages[name] = (languages[name] || 0) + bytes;
 }
 const totalBytes = Object.values(languages).reduce((a, b) => a + b, 0);
@@ -67,6 +69,7 @@ activity += '<text x="19" y="126" class="small">L</text><text x="19" y="156" cla
 shades.forEach((color, index) => { activity += `<rect x="${713 + index * 16}" y="226" width="12" height="12" rx="3" fill="${color}"/>`; });
 activity += '<text x="802" y="237" class="small">Más</text>';
 await mkdir('assets', { recursive: true });
+await writeFile('assets/github-data.json', JSON.stringify({schemaVersion:1,username,generatedAt:new Date().toISOString(),repositories:repositoryData,days:weeks.flatMap(week=>week.contributionDays)}, null, 2));
 await writeFile('assets/github-stats.svg', svg(330, 'Repositorios públicos y lenguajes de AngelJdev', stats));
 await writeFile('assets/github-activity.svg', svg(260, 'Contribuciones visibles de AngelJdev durante los últimos doce meses', activity));
 console.log(`Generated profile charts from ${repositories.length} public repositories.`);
