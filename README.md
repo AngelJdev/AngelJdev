@@ -67,6 +67,8 @@ Los badges representan tecnologías que he utilizado en proyectos o prácticas; 
 
 ## Actividad en GitHub
 
+<p align="center"><a href="https://angeljdev.github.io/#estadisticas"><img alt="Explorar estadísticas interactivas" src="https://img.shields.io/badge/Explorar_estad%C3%ADsticas-interactivas-1D5E64?style=for-the-badge"></a></p>
+
 ![Resumen de repositorios públicos y distribución de lenguajes](assets/github-stats.svg)
 
 ![Calendario de contribuciones visibles de los últimos doce meses](assets/github-activity.svg)
