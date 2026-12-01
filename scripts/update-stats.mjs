@@ -1,4 +1,5 @@
 import { mkdir, writeFile } from 'node:fs/promises';
+import { auditTechnologies } from './technology-audit.mjs';
 
 const username = 'AngelJdev';
 const token = process.env.GH_TOKEN;
@@ -23,8 +24,9 @@ const languages = {};
 const repositoryData = [];
 // Sequential requests keep the job well below secondary API concurrency limits.
 for (const repo of repositories) {
-  const data = await request(repo.languages_url);
-  repositoryData.push({name:repo.name,description:repo.description||'',stars:repo.stargazers_count,updatedAt:repo.pushed_at||repo.updated_at,languages:data});
+  const audit = await auditTechnologies(repo, request);
+  const data = audit.languages;
+  repositoryData.push({name:repo.name,description:repo.description||'',stars:repo.stargazers_count,updatedAt:repo.pushed_at||repo.updated_at,languages:data,technologies:audit.technologies});
   for (const [name, bytes] of Object.entries(data)) languages[name] = (languages[name] || 0) + bytes;
 }
 const totalBytes = Object.values(languages).reduce((a, b) => a + b, 0);
@@ -37,20 +39,21 @@ const weeks = calendar.weeks;
 const colors = ['#59cbb5', '#68a6ff', '#d8e98a', '#b49bf5', '#f3b583', '#ed92af'];
 const style = `<style>text{font-family:Arial,Helvetica,sans-serif}.title{font-size:22px;font-weight:700;fill:#e8f1f2}.label{font-size:14px;fill:#a9bcc0}.value{font-size:34px;font-weight:700;fill:#dcfa87}.body{font-size:15px;fill:#e8f1f2}.small{font-size:12px;fill:#a9bcc0}</style>`;
 const svg = (height, title, content) => `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="${height}" viewBox="0 0 900 ${height}" role="img" aria-labelledby="title"><title id="title">${esc(title)}</title><rect x="1" y="1" width="898" height="${height - 2}" rx="16" fill="#102f36" stroke="#29484e"/>${style}${content}</svg>`;
-let stats = '<text x="30" y="38" class="title">Código y proyectos</text>';
-stats += `<text x="30" y="64" class="small">${esc(username)} · Actualizado ${date}</text>`;
-const metrics = [['Repositorios públicos', repositories.length], ['Contribuciones visibles / año', calendar.totalContributions], ['Estrellas en repositorios', repositories.reduce((sum, r) => sum + r.stargazers_count, 0)]];
-metrics.forEach(([label, value], index) => {
-  const y = 110 + index * 67;
-  stats += `<text x="30" y="${y}" class="value">${number(value)}</text><text x="30" y="${y + 22}" class="label">${esc(label)}</text>`;
-});
-stats += '<line x1="365" y1="85" x2="365" y2="285" stroke="#29484e"/><text x="400" y="99" class="body">Lenguajes en repositorios públicos</text>';
-top.forEach(([name, bytes], index) => {
-  const y = 130 + index * 27;
-  const percent = totalBytes ? bytes / totalBytes * 100 : 0;
-  stats += `<text x="400" y="${y}" class="label">${esc(name)}</text><rect x="520" y="${y - 10}" width="270" height="9" rx="4" fill="#29484e"/><rect x="520" y="${y - 10}" width="${Math.max(1, 270 * percent / 100).toFixed(2)}" height="9" rx="4" fill="${colors[index]}"/><text x="807" y="${y}" class="small">${percent.toFixed(1)}%</text>`;
-});
-stats += '<text x="400" y="306" class="small">Distribución por bytes de código; no mide experiencia ni tiempo.</text>';
+const technologyCounts = new Map();
+for (const repo of repositoryData) for (const technology of repo.technologies) {
+  const item = technologyCounts.get(technology.name) || {name:technology.name,category:technology.category,count:0};
+  item.count++;technologyCounts.set(technology.name,item);
+}
+const entries = [...technologyCounts.values()].sort((a,b)=>a.category.localeCompare(b.category)||b.count-a.count||a.name.localeCompare(b.name));
+const rows = Math.ceil(entries.length/2);
+const statsHeight = 240 + rows*29;
+let stats = '<text x="30" y="38" class="title">Código y tecnologías de mis proyectos</text>';
+stats += `<text x="30" y="64" class="small">${esc(username)} · Código fuente y documentación · Actualizado ${date}</text>`;
+const metrics = [['Repositorios públicos',repositories.length],['Contribuciones visibles / año',calendar.totalContributions],['Tecnologías identificadas',entries.length]];
+metrics.forEach(([label,value],index)=>{const x=30+index*290;stats+=`<text x="${x}" y="112" class="value">${number(value)}</text><text x="${x}" y="136" class="label">${esc(label)}</text>`;});
+stats += '<text x="30" y="175" class="body">Presencia por tecnología: número de proyectos, sin ponderar por tamaño</text>';
+entries.forEach((item,index)=>{const column=index<rows?0:1;const row=index%rows;const x=30+column*440;const y=208+row*29;stats+=`<text x="${x}" y="${y}" class="label">${esc(item.name)}</text><rect x="${x+155}" y="${y-10}" width="190" height="9" rx="4" fill="#29484e"/><rect x="${x+155}" y="${y-10}" width="${190*item.count/repositories.length}" height="9" rx="4" fill="${colors[column]}"/><text x="${x+355}" y="${y}" class="small">${item.count} proy.</text>`;});
+stats+=`<text x="30" y="${statsHeight-14}" class="small">Incluye tecnologías documentadas o propuestas; excluye entornos virtuales y dependencias.</text>`;
 let activity = `<text x="30" y="38" class="title">Constancia en GitHub</text><text x="30" y="64" class="label">Últimos doce meses · ${number(calendar.totalContributions)} contribuciones visibles</text>`;
 const maximum = Math.max(1, ...weeks.flatMap(w => w.contributionDays.map(d => d.contributionCount)));
 const shades = ['#29454b', '#205e56', '#238671', '#45b99a', '#dcfa87'];
@@ -69,7 +72,7 @@ activity += '<text x="19" y="126" class="small">L</text><text x="19" y="156" cla
 shades.forEach((color, index) => { activity += `<rect x="${713 + index * 16}" y="226" width="12" height="12" rx="3" fill="${color}"/>`; });
 activity += '<text x="802" y="237" class="small">Más</text>';
 await mkdir('assets', { recursive: true });
-await writeFile('assets/github-data.json', JSON.stringify({schemaVersion:1,username,generatedAt:new Date().toISOString(),repositories:repositoryData,days:weeks.flatMap(week=>week.contributionDays)}, null, 2));
-await writeFile('assets/github-stats.svg', svg(330, 'Repositorios públicos y lenguajes de AngelJdev', stats));
+await writeFile('assets/github-data.json', JSON.stringify({schemaVersion:2,methodology:'source-and-documentation-project-presence',username,generatedAt:new Date().toISOString(),repositories:repositoryData,days:weeks.flatMap(week=>week.contributionDays)}, null, 2));
+await writeFile('assets/github-stats.svg', svg(statsHeight, 'Tecnologías de los proyectos de AngelJdev según código y documentación', stats));
 await writeFile('assets/github-activity.svg', svg(260, 'Contribuciones visibles de AngelJdev durante los últimos doce meses', activity));
 console.log(`Generated profile charts from ${repositories.length} public repositories.`);

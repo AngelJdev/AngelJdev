@@ -69,11 +69,11 @@ Los badges representan tecnologías que he utilizado en proyectos o prácticas; 
 
 <p align="center"><a href="https://angeljdev.github.io/#estadisticas"><img alt="Explorar estadísticas interactivas" src="https://img.shields.io/badge/Explorar_estad%C3%ADsticas-interactivas-1D5E64?style=for-the-badge"></a></p>
 
-![Resumen de repositorios públicos y distribución de lenguajes](assets/github-stats.svg)
+![Tecnologías identificadas en el código y la documentación de mis proyectos](assets/github-stats.svg)
 
 ![Calendario de contribuciones visibles de los últimos doce meses](assets/github-activity.svg)
 
-<sub>Gráficas actualizadas mediante GitHub Actions. Los lenguajes se calculan por bytes de código en repositorios públicos propios, sin forks ni repositorios archivados; no equivalen a horas de uso ni a nivel de dominio. El calendario muestra las contribuciones visibles que informa GitHub.</sub>
+<sub>Gráficas actualizadas mediante GitHub Actions. Cada tecnología cuenta una vez por proyecto público propio, según el código y la documentación de texto; se excluyen forks, repositorios archivados, dependencias y entornos virtuales. La documentación puede incluir propuestas: la presencia no equivale a implementación, autoría individual, horas de uso ni nivel de dominio. El calendario muestra las contribuciones visibles que informa GitHub.</sub>
 
 ## En lo que sigo aprendiendo
 

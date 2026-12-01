@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - scripts/update-stats.mjs
+      - scripts/technology-audit.mjs
       - .github/workflows/profile-stats.yml
   schedule:
     - cron: '17 6 * * *'
