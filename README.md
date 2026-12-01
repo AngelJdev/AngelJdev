@@ -69,6 +69,16 @@ Los badges representan tecnologías que he utilizado en proyectos o prácticas; 
 
 <p align="center"><a href="https://angeljdev.github.io/#estadisticas"><img alt="Explorar estadísticas interactivas" src="https://img.shields.io/badge/Explorar_estad%C3%ADsticas-interactivas-1D5E64?style=for-the-badge"></a></p>
 
+### Racha de contribuciones
+
+[![Racha actual, mejor racha y contribuciones de AngelJdev](https://streak-stats.demolab.com/?user=AngelJdev&locale=es&background=102F36&border=29484E&stroke=59CBB5&ring=DCFA87&fire=DCFA87&currStreakNum=E8F1F2&sideNums=E8F1F2&currStreakLabel=DCFA87&sideLabels=A9BCC0&dates=A9BCC0&hide_border=false)](https://github.com/AngelJdev)
+
+### Actividad reciente
+
+[![Actividad de AngelJdev durante los últimos 31 días](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AngelJdev&bg_color=102f36&color=a9bcc0&line=59cbb5&point=dcfa87&area=true&hide_border=true&custom_title=Actividad%20de%20los%20ultimos%2031%20dias)](https://github.com/AngelJdev)
+
+### Tecnologías presentes en mis proyectos
+
 ![Tecnologías identificadas en el código y la documentación de mis proyectos](assets/github-stats.svg)
 
 ![Calendario de contribuciones visibles de los últimos doce meses](assets/github-activity.svg)
