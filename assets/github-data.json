@@ -1,7 +1,8 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
+  "methodology": "source-and-documentation-project-presence",
   "username": "AngelJdev",
-  "generatedAt": "2026-12-01T02:11:56.357Z",
+  "generatedAt": "2026-12-01T02:28:30.950Z",
   "repositories": [
     {
       "name": "10A-DMI",
@@ -9,15 +10,151 @@
       "stars": 1,
       "updatedAt": "2026-11-17T21:47:38Z",
       "languages": {
-        "C++": 25188,
-        "CMake": 19756,
-        "HTML": 13620,
-        "Dart": 13552,
-        "Swift": 2036,
-        "C": 1488,
-        "Kotlin": 129,
-        "Objective-C": 38
-      }
+        "Kotlin": 18418,
+        "HTML": 3506048,
+        "Dart": 235596,
+        "Swift": 8767,
+        "C": 26592,
+        "C++": 81121
+      },
+      "technologies": [
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/practica-03/README.md",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/practica-03/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica-05/README.md",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub Pages",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica-05/README.md",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/README.md"
+            }
+          ]
+        },
+        {
+          "name": "C",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "docs/Practica-05/ios/Runner/Runner-Bridging-Header.h",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/ios/Runner/Runner-Bridging-Header.h"
+            }
+          ]
+        },
+        {
+          "name": "C++",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "docs/Practica-05/linux/flutter/generated_plugin_registrant.cc",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/linux/flutter/generated_plugin_registrant.cc"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica-05/windows/runner/CMakeLists.txt",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/windows/runner/CMakeLists.txt"
+            }
+          ]
+        },
+        {
+          "name": "Dart",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "docs/Practica-05/integration_test/app_test.dart",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/integration_test/app_test.dart"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica-05/README.md",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/README.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "docs/Practica-05/arquitectura/especifica.html",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/arquitectura/especifica.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica-05/README.md",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Kotlin",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "docs/Practica-05/android/app/build.gradle.kts",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/android/app/build.gradle.kts"
+            }
+          ]
+        },
+        {
+          "name": "PowerShell",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica-05/README.md",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Swift",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "docs/Practica-05/ios/Runner/AppDelegate.swift",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/ios/Runner/AppDelegate.swift"
+            }
+          ]
+        },
+        {
+          "name": "Flutter",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica-05/README.md",
+              "url": "https://github.com/AngelJdev/10A-DMI/blob/main/docs/Practica-05/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "10A-IDGS_INTEGRADORA_230592",
@@ -26,7 +163,179 @@
       "updatedAt": "2026-12-01T01:45:47Z",
       "languages": {
         "HTML": 128320
-      }
+      },
+      "technologies": [
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Scikit-learn",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CongresoNEXT26/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/CongresoNEXT26/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Docker",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CongresoNEXT26/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/CongresoNEXT26/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub Pages",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CongresoNEXT26/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/CongresoNEXT26/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JWT",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Keycloak",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "localStorage",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CongresoNEXT26/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/CongresoNEXT26/README.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "CongresoNEXT26/index.html",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/CongresoNEXT26/index.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CongresoNEXT26/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/CongresoNEXT26/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CongresoNEXT26/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/CongresoNEXT26/README.md"
+            }
+          ]
+        },
+        {
+          "name": "SQL",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "FastAPI",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Flutter",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "practica02/README.md",
+              "url": "https://github.com/AngelJdev/10A-IDGS_INTEGRADORA_230592/blob/main/practica02/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "10_INTEGRADORA_230592_A",
@@ -35,32 +344,293 @@
       "updatedAt": "2026-09-23T20:26:47Z",
       "languages": {
         "HTML": 3123
-      }
+      },
+      "technologies": [
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        },
+        {
+          "name": "Docker",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        },
+        {
+          "name": "Keycloak",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "artifacts/mobile-architecture.html",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/artifacts/mobile-architecture.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        },
+        {
+          "name": "FastAPI",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        },
+        {
+          "name": "Flutter",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Evidencias_Practica02.md",
+              "url": "https://github.com/AngelJdev/10_INTEGRADORA_230592_A/blob/main/Evidencias_Practica02.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "AngelJdev",
       "description": "Perfil de Ángel de Jesús Baños Téllez: desarrollo web, móvil, IoT y proyectos de software.",
       "stars": 0,
-      "updatedAt": "2026-12-01T02:11:28Z",
+      "updatedAt": "2026-12-01T02:27:09Z",
       "languages": {
-        "JavaScript": 6360
-      }
+        "JavaScript": 12303
+      },
+      "technologies": [
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "scripts/technology-audit.mjs",
+              "url": "https://github.com/AngelJdev/AngelJdev/blob/main/scripts/technology-audit.mjs"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "AngelJdev.github.io",
       "description": "Portafolio profesional de Ángel de Jesús Baños Téllez: proyectos, evidencias y contacto.",
       "stars": 0,
-      "updatedAt": "2026-12-01T01:44:34Z",
+      "updatedAt": "2026-12-01T02:27:07Z",
       "languages": {
-        "HTML": 29458
-      }
+        "HTML": 33082,
+        "CSS": 5592,
+        "JavaScript": 9804
+      },
+      "technologies": [
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub Pages",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "CSS",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "stats.css",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/stats.css"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "index.html",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/index.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "stats.js",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/stats.js"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/AngelJdev.github.io/blob/main/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Casa_Inteligente_2025",
       "description": "Proyecto de casa inteligente, en el cual se implementa la automatizacion de la misma mediante IOT controlado por una API",
       "stars": 0,
       "updatedAt": "2025-03-03T17:33:25Z",
-      "languages": {}
+      "languages": {},
+      "technologies": [
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Casa_Inteligente_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Casa_Inteligente_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "MQTT",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Casa_Inteligente_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Wemos D1 Mini",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Casa_Inteligente_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Angular",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Casa_Inteligente_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Express",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Casa_Inteligente_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Casa_Inteligente_2025/blob/main/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "EmporinOne_2025",
@@ -68,9 +638,154 @@
       "stars": 1,
       "updatedAt": "2025-08-25T18:47:08Z",
       "languages": {
-        "TypeScript": 80778,
-        "JavaScript": 23907
-      }
+        "JavaScript": 23907,
+        "TypeScript": 80778
+      },
+      "technologies": [
+        {
+          "name": "Firebase",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "mobile/README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/mobile/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JWT",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Go",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "mobile/README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/mobile/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "backend/config/db.js",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/backend/config/db.js"
+            }
+          ]
+        },
+        {
+          "name": "TypeScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "mobile/app/(tabs)/_layout.tsx",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/mobile/app/(tabs)/_layout.tsx"
+            }
+          ]
+        },
+        {
+          "name": "Expo",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Express",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "React Native",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "React Native Paper",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/EmporinOne_2025/blob/main/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "NEXTCONGRESO_230592",
@@ -79,7 +794,80 @@
       "updatedAt": "2026-11-30T23:33:51Z",
       "languages": {
         "HTML": 42910
-      }
+      },
+      "technologies": [
+        {
+          "name": "Scikit-learn",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/NEXTCONGRESO_230592/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/NEXTCONGRESO_230592/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub Pages",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/NEXTCONGRESO_230592/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "localStorage",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/NEXTCONGRESO_230592/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "index.html",
+              "url": "https://github.com/AngelJdev/NEXTCONGRESO_230592/blob/main/index.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/NEXTCONGRESO_230592/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/NEXTCONGRESO_230592/blob/main/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "PC-Hospital-MD-Quantify",
@@ -87,18 +875,285 @@
       "stars": 1,
       "updatedAt": "2026-06-01T01:06:35Z",
       "languages": {
-        "Python": 60180310,
-        "C": 623492,
-        "C++": 290667,
-        "Cython": 48713,
-        "PowerShell": 32728,
-        "Shell": 5595,
-        "Lua": 3732,
-        "JavaScript": 3677,
-        "Assembly": 3086,
-        "Batchfile": 1555,
-        "Go Template": 356
-      }
+        "SQL": 37433,
+        "Python": 166984
+      },
+      "technologies": [
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CONTRIBUTING.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/CONTRIBUTING.md"
+            }
+          ]
+        },
+        {
+          "name": "Mongoose",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "DataBases/NoSQL/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/NoSQL/README.md"
+            }
+          ]
+        },
+        {
+          "name": "MySQL",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "DataBases/NoSQL/DD/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/NoSQL/DD/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Redis",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Docs/EvaluacionAPI/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Docs/EvaluacionAPI/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Bcrypt",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "DataBases/SQL/DD/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/SQL/DD/README.md"
+            }
+          ]
+        },
+        {
+          "name": "ESLint",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CONTRIBUTING.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/CONTRIBUTING.md"
+            }
+          ]
+        },
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CONTRIBUTING.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/CONTRIBUTING.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "DataBases/NoSQL/Backups/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/NoSQL/Backups/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Jest",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JWT",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "DataBases/NoSQL/DD/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/NoSQL/DD/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Postman",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CONTRIBUTING.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/CONTRIBUTING.md"
+            }
+          ]
+        },
+        {
+          "name": "Swagger",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Deliverables/API/DeployManual/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Deliverables/API/DeployManual/README.md"
+            }
+          ]
+        },
+        {
+          "name": "CSS",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Docs/GUIs/Interfaces_Graficas.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Docs/GUIs/Interfaces_Graficas.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CONTRIBUTING.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/CONTRIBUTING.md"
+            }
+          ]
+        },
+        {
+          "name": "Python",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "DataBases/backup_manager.py",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/backup_manager.py"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "DataBases/NoSQL/Schemas/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/NoSQL/Schemas/README.md"
+            }
+          ]
+        },
+        {
+          "name": "SQL",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "DataBases/SQL/Functions/fn_generar_antecedentes.sql",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/SQL/Functions/fn_generar_antecedentes.sql"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CONTRIBUTING.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/CONTRIBUTING.md"
+            }
+          ]
+        },
+        {
+          "name": "Axios",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Deliverables/WebApp/ReadME.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Deliverables/WebApp/ReadME.md"
+            }
+          ]
+        },
+        {
+          "name": "Express",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Deliverables/WebApp/ReadME.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Deliverables/WebApp/ReadME.md"
+            }
+          ]
+        },
+        {
+          "name": "FastAPI",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "DataBases/NoSQL/Schemas/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/DataBases/NoSQL/Schemas/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Deliverables/WebApp/DeployManual/README.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Deliverables/WebApp/DeployManual/README.md"
+            }
+          ]
+        },
+        {
+          "name": "React",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "CONTRIBUTING.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/CONTRIBUTING.md"
+            }
+          ]
+        },
+        {
+          "name": "React Router",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Deliverables/WebApp/source/frontend/README.MD",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Deliverables/WebApp/source/frontend/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "Socket.IO",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Deliverables/WebApp/ReadME.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Deliverables/WebApp/ReadME.md"
+            }
+          ]
+        },
+        {
+          "name": "Tailwind CSS",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Docs/GUIs/Interfaces_Graficas.md",
+              "url": "https://github.com/AngelJdev/PC-Hospital-MD-Quantify/blob/main/Docs/GUIs/Interfaces_Graficas.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "point-of-sale-English-system",
@@ -107,9 +1162,192 @@
       "updatedAt": "2026-07-31T20:22:07Z",
       "languages": {
         "JavaScript": 285212,
-        "CSS": 93721,
-        "HTML": 371
-      }
+        "HTML": 371,
+        "CSS": 93721
+      },
+      "technologies": [
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "Mongoose",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "ESLint",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "frontend/README.md",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/frontend/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "JWT",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "CSS",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "frontend/src/App.css",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/frontend/src/App.css"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "frontend/index.html",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/frontend/index.html"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "backend/add_images.js",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/backend/add_images.js"
+            }
+          ]
+        },
+        {
+          "name": "TypeScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "frontend/README.md",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/frontend/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Axios",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "Expo",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "mobile-companion/AGENTS.md",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/mobile-companion/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "Express",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "React",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.MD",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/README.MD"
+            }
+          ]
+        },
+        {
+          "name": "Vite",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "frontend/README.md",
+              "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/frontend/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "QUANTIFY",
@@ -118,13 +1356,546 @@
       "updatedAt": "2026-08-21T16:29:08Z",
       "languages": {
         "JavaScript": 1081195,
-        "Kotlin": 324652,
-        "Python": 86213,
-        "Jupyter Notebook": 84643,
+        "SQL": 109237,
+        "Python": 96495,
+        "HTML": 372,
         "CSS": 6506,
-        "Batchfile": 4133,
-        "HTML": 372
-      }
+        "Jupyter Notebook": 84643,
+        "Kotlin": 332479
+      },
+      "technologies": [
+        {
+          "name": "Gemini",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Jupyter",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Guia_Proyecto_Integrador.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/Guia_Proyecto_Integrador.md"
+            }
+          ]
+        },
+        {
+          "name": "Mongoose",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "MySQL",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "NumPy",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Guia_Proyecto_Integrador.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/Guia_Proyecto_Integrador.md"
+            }
+          ]
+        },
+        {
+          "name": "Pandas",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Prisma",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/management/gestion-pmbok.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/docs/management/gestion-pmbok.md"
+            }
+          ]
+        },
+        {
+          "name": "Redis",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Scikit-learn",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Sequelize",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Android TV",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Bcrypt",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Docker",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/deployment/manual-despliegue-api.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/docs/deployment/manual-despliegue-api.md"
+            }
+          ]
+        },
+        {
+          "name": "ESLint",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Guia_Proyecto_Integrador.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/Guia_Proyecto_Integrador.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Guia_Proyecto_Integrador.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/Guia_Proyecto_Integrador.md"
+            }
+          ]
+        },
+        {
+          "name": "Jest",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JWT",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Nodemailer",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Postman",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Swagger",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Guia_Proyecto_Integrador.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/Guia_Proyecto_Integrador.md"
+            }
+          ]
+        },
+        {
+          "name": "Wear OS",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "CSS",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "frontend/src/App.css",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/frontend/src/App.css"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "frontend/index.html",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/frontend/index.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/management/gestion-pmbok.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/docs/management/gestion-pmbok.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "backend/API/controllers/achievement.controller.js",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/backend/API/controllers/achievement.controller.js"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/docs/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Jupyter Notebook",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "notebooks/data_preparation/02_data_splitting.ipynb",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/notebooks/data_preparation/02_data_splitting.ipynb"
+            }
+          ]
+        },
+        {
+          "name": "Kotlin",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "smartTV/smartTVQuantify/app/build.gradle.kts",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/smartTV/smartTVQuantify/app/build.gradle.kts"
+            }
+          ]
+        },
+        {
+          "name": "PowerShell",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/deployment/manual-despliegue-api.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/docs/deployment/manual-despliegue-api.md"
+            }
+          ]
+        },
+        {
+          "name": "Python",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "backend/ml/predict.py",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/backend/ml/predict.py"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Guia_Proyecto_Integrador.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/Guia_Proyecto_Integrador.md"
+            }
+          ]
+        },
+        {
+          "name": "SQL",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "backend/API/docs/02_onboarding_achievements.sql",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/backend/API/docs/02_onboarding_achievements.sql"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Axios",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Express",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "FastAPI",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/architecture/arquitectura.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/docs/architecture/arquitectura.md"
+            }
+          ]
+        },
+        {
+          "name": "Formik",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Framer Motion",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "React",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "React Native",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/architecture/arquitectura.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/docs/architecture/arquitectura.md"
+            }
+          ]
+        },
+        {
+          "name": "React Router",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Recharts",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Socket.IO",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "Guia_Proyecto_Integrador.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/Guia_Proyecto_Integrador.md"
+            }
+          ]
+        },
+        {
+          "name": "Tailwind CSS",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Vite",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Yup",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/QUANTIFY/blob/main/README.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Quantify-Core",
@@ -132,25 +1903,574 @@
       "stars": 1,
       "updatedAt": "2026-11-27T07:15:17Z",
       "languages": {
-        "TypeScript": 553843,
-        "JavaScript": 515234,
-        "Dart": 290543,
-        "CSS": 243979,
-        "HTML": 18009,
-        "PLpgSQL": 11036,
-        "Python": 7180,
-        "Dockerfile": 2150,
+        "Kotlin": 3160,
         "Swift": 900,
-        "Kotlin": 118,
-        "Objective-C": 38
-      }
+        "C": 38,
+        "Dart": 290543,
+        "Python": 116097,
+        "JavaScript": 870326,
+        "HTML": 2732524,
+        "TypeScript": 553843,
+        "CSS": 308385,
+        "SQL": 13300
+      },
+      "technologies": [
+        {
+          "name": "Firebase",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica04/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/Practica04/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Gemini",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/Practica04/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/Practica04/README.md"
+            }
+          ]
+        },
+        {
+          "name": "MongoDB",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "MySQL",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "NumPy",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/examen/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/examen/README.md"
+            }
+          ]
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "Redis",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "Scikit-learn",
+          "category": "Datos e IA",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/examen/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/examen/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Android TV",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/examen/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/examen/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Docker",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "ESLint",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/web/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Figma",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/web/docs/frontend-islas-2026-11-18.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/docs/frontend-islas-2026-11-18.md"
+            }
+          ]
+        },
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": ".github/CONFIGURACION.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/.github/CONFIGURACION.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": ".github/CONFIGURACION.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/.github/CONFIGURACION.md"
+            }
+          ]
+        },
+        {
+          "name": "GitHub Pages",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JWT",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Keycloak",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "localStorage",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/web/docs/pwa-referencia.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/docs/pwa-referencia.md"
+            }
+          ]
+        },
+        {
+          "name": "Postman",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Swagger",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/arquitectura/adr/0006-integracion-api-identidad-http.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/arquitectura/adr/0006-integracion-api-identidad-http.md"
+            }
+          ]
+        },
+        {
+          "name": "Wear OS",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "C",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/mobile/ios/Runner/Runner-Bridging-Header.h",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/ios/Runner/Runner-Bridging-Header.h"
+            }
+          ]
+        },
+        {
+          "name": "CSS",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/web/src/app/appearance/experience.css",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/src/app/appearance/experience.css"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/web/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Dart",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/mobile/lib/api/http_transport.dart",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/lib/api/http_transport.dart"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/mobile/web/index.html",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/web/index.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/mobile/tool/capture_prototype.mjs",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/tool/capture_prototype.mjs"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Kotlin",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/mobile/android/app/build.gradle.kts",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/android/app/build.gradle.kts"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/examen/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/examen/README.md"
+            }
+          ]
+        },
+        {
+          "name": "PowerShell",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/mobile/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Python",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/mobile/tool/android_brand.py",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/tool/android_brand.py"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "Shell",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/web/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/README.md"
+            }
+          ]
+        },
+        {
+          "name": "SQL",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "services/api/db/migrations/001_core.sql",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/services/api/db/migrations/001_core.sql"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/mobile/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Swift",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/mobile/ios/Runner/AppDelegate.swift",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/mobile/ios/Runner/AppDelegate.swift"
+            }
+          ]
+        },
+        {
+          "name": "TypeScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "apps/web/playwright.config.ts",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/playwright.config.ts"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "Express",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "FastAPI",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "Flutter",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "NestJS",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "React",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        },
+        {
+          "name": "React Router",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "apps/web/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/apps/web/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Recharts",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/examen/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/examen/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Socket.IO",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/examen/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/examen/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Tailwind CSS",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "docs/examen/README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/docs/examen/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Unity",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/README.md"
+            }
+          ]
+        },
+        {
+          "name": "Vite",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "AGENTS.md",
+              "url": "https://github.com/AngelJdev/Quantify-Core/blob/main/AGENTS.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "TECHPyME_NEXUS",
       "description": "Sistema Integral de gestión empresarial diseñado bajo principios Clean Architecture y SOLID. Nexus actúa como el nucleo para pequeñas y medianas empresas todo bajo una infraestructura moderna y eficiente.",
       "stars": 1,
       "updatedAt": "2026-03-02T05:02:35Z",
-      "languages": {}
+      "languages": {},
+      "technologies": [
+        {
+          "name": "Git",
+          "category": "Herramientas e IoT",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/TECHPyME_NEXUS/blob/main/README.md"
+            }
+          ]
+        }
+      ]
     }
   ],
   "days": [
@@ -1981,7 +4301,7 @@
     },
     {
       "date": "2026-11-30",
-      "contributionCount": 22,
+      "contributionCount": 26,
       "weekday": 1
     },
     {
