@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "methodology": "source-and-documentation-project-presence",
   "username": "AngelJdev",
-  "generatedAt": "2026-12-03T07:11:45.818Z",
+  "generatedAt": "2026-12-04T14:48:52.350Z",
   "repositories": [
     {
       "name": "10A-DMI",
@@ -445,7 +445,7 @@
       "name": "AngelJdev",
       "description": "Perfil de Ángel de Jesús Baños Téllez: desarrollo web, móvil, IoT y proyectos de software.",
       "stars": 0,
-      "updatedAt": "2026-12-02T02:19:14Z",
+      "updatedAt": "2026-12-03T07:11:46Z",
       "languages": {
         "JavaScript": 12303
       },
@@ -1344,6 +1344,78 @@
               "kind": "Documentación (puede incluir propuestas)",
               "path": "frontend/README.md",
               "url": "https://github.com/AngelJdev/point-of-sale-English-system/blob/main/frontend/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pwa-geolocalizacion",
+      "description": "GeoPWA: geolocalizacion y mapas, instalable como app web.",
+      "stars": 0,
+      "updatedAt": "2026-12-04T00:52:57Z",
+      "languages": {
+        "JavaScript": 9071,
+        "HTML": 7075,
+        "CSS": 20622
+      },
+      "technologies": [
+        {
+          "name": "CSS",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "styles.css",
+              "url": "https://github.com/AngelJdev/pwa-geolocalizacion/blob/main/styles.css"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "GUIA-DE-ESTUDIO.md",
+              "url": "https://github.com/AngelJdev/pwa-geolocalizacion/blob/main/GUIA-DE-ESTUDIO.md"
+            }
+          ]
+        },
+        {
+          "name": "HTML",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "index.html",
+              "url": "https://github.com/AngelJdev/pwa-geolocalizacion/blob/main/index.html"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "GUIA-DE-ESTUDIO.md",
+              "url": "https://github.com/AngelJdev/pwa-geolocalizacion/blob/main/GUIA-DE-ESTUDIO.md"
+            }
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Lenguajes",
+          "sources": [
+            {
+              "kind": "Código",
+              "path": "app.js",
+              "url": "https://github.com/AngelJdev/pwa-geolocalizacion/blob/main/app.js"
+            },
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "GUIA-DE-ESTUDIO.md",
+              "url": "https://github.com/AngelJdev/pwa-geolocalizacion/blob/main/GUIA-DE-ESTUDIO.md"
+            }
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Web y móvil",
+          "sources": [
+            {
+              "kind": "Documentación (puede incluir propuestas)",
+              "path": "README.md",
+              "url": "https://github.com/AngelJdev/pwa-geolocalizacion/blob/main/README.md"
             }
           ]
         }
@@ -4316,8 +4388,13 @@
     },
     {
       "date": "2026-12-03",
-      "contributionCount": 0,
+      "contributionCount": 1,
       "weekday": 4
+    },
+    {
+      "date": "2026-12-04",
+      "contributionCount": 1,
+      "weekday": 5
     }
   ]
 }
