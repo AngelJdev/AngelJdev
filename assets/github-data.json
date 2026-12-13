@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "methodology": "source-and-documentation-project-presence",
   "username": "AngelJdev",
-  "generatedAt": "2026-12-12T22:06:58.262Z",
+  "generatedAt": "2026-12-13T21:29:08.171Z",
   "repositories": [
     {
       "name": "10A-DMI",
@@ -445,7 +445,7 @@
       "name": "AngelJdev",
       "description": "Perfil de Ángel de Jesús Baños Téllez: desarrollo web, móvil, IoT y proyectos de software.",
       "stars": 0,
-      "updatedAt": "2026-12-11T23:25:21Z",
+      "updatedAt": "2026-12-12T22:06:59Z",
       "languages": {
         "JavaScript": 12303
       },
@@ -2586,41 +2586,6 @@
   ],
   "days": [
     {
-      "date": "2025-12-07",
-      "contributionCount": 0,
-      "weekday": 0
-    },
-    {
-      "date": "2025-12-08",
-      "contributionCount": 0,
-      "weekday": 1
-    },
-    {
-      "date": "2025-12-09",
-      "contributionCount": 0,
-      "weekday": 2
-    },
-    {
-      "date": "2025-12-10",
-      "contributionCount": 0,
-      "weekday": 3
-    },
-    {
-      "date": "2025-12-11",
-      "contributionCount": 0,
-      "weekday": 4
-    },
-    {
-      "date": "2025-12-12",
-      "contributionCount": 0,
-      "weekday": 5
-    },
-    {
-      "date": "2025-12-13",
-      "contributionCount": 0,
-      "weekday": 6
-    },
-    {
       "date": "2025-12-14",
       "contributionCount": 0,
       "weekday": 0
@@ -4439,6 +4404,11 @@
       "date": "2026-12-12",
       "contributionCount": 0,
       "weekday": 6
+    },
+    {
+      "date": "2026-12-13",
+      "contributionCount": 0,
+      "weekday": 0
     }
   ]
 }
