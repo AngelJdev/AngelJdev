@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "methodology": "source-and-documentation-project-presence",
   "username": "AngelJdev",
-  "generatedAt": "2026-12-27T13:11:17.011Z",
+  "generatedAt": "2026-12-28T16:32:41.678Z",
   "repositories": [
     {
       "name": "10A-DMI",
@@ -445,7 +445,7 @@
       "name": "AngelJdev",
       "description": "Perfil de Ángel de Jesús Baños Téllez: desarrollo web, móvil, IoT y proyectos de software.",
       "stars": 0,
-      "updatedAt": "2026-12-26T12:59:07Z",
+      "updatedAt": "2026-12-27T13:11:18Z",
       "languages": {
         "JavaScript": 12303
       },
@@ -1159,11 +1159,11 @@
       "name": "point-of-sale-English-system",
       "description": "sistema de punto de venta",
       "stars": 1,
-      "updatedAt": "2026-07-31T20:22:07Z",
+      "updatedAt": "2026-12-27T21:42:24Z",
       "languages": {
-        "JavaScript": 285212,
+        "JavaScript": 286046,
         "HTML": 371,
-        "CSS": 93721
+        "CSS": 92907
       },
       "technologies": [
         {
@@ -4407,8 +4407,13 @@
     },
     {
       "date": "2026-12-27",
-      "contributionCount": 0,
+      "contributionCount": 4,
       "weekday": 0
+    },
+    {
+      "date": "2026-12-28",
+      "contributionCount": 0,
+      "weekday": 1
     }
   ]
 }
